@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blessing Enterprises — ERP Preview</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<style>
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 213.8 100% 96.9%;
+    --accent-foreground: 224.3 76.3% 48%;
+    --destructive: 0 61.3% 52.4%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 120 86.3% 34.3%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40.8 95.7% 53.9%;
+    --warning-foreground: 28 80% 15%;
+    --border: 214.3 31.8% 91.4%;
+    --sidebar: 0 0% 100%;
+    --sidebar-foreground: 215.3 25% 26.7%;
+    --sidebar-accent: 213.8 100% 96.9%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    --chart-1: 212.8 67.7% 50.2%;
+    --chart-2: 17 82.1% 56.3%;
+    --chart-3: 158.5 73.3% 39.6%;
+    --chart-4: 40.8 100% 46.5%;
+    --chart-5: 337.4 70.3% 69.6%;
+    --radius: 0.75rem;
+  }
+  html.dark {
+    --background: 220 48.8% 8.4%;
+    --foreground: 214.3 31.8% 91.4%;
+    --card: 222.2 47.4% 11.2%;
+    --card-foreground: 214.3 31.8% 91.4%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 214.3 31.8% 91.4%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 226.2 57% 21%;
+    --accent-foreground: 211.7 96.4% 78.4%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 222.2 47.4% 11.2%;
+    --success: 142.1 70.6% 45.3%;
+    --success-foreground: 222.2 47.4% 11.2%;
+    --warning: 37.7 92.1% 50.2%;
+    --warning-foreground: 28 80% 12%;
+    --border: 217.2 32.6% 17.5%;
+    --sidebar: 220.8 49% 10%;
+    --sidebar-foreground: 212.7 26.8% 83.9%;
+    --sidebar-accent: 226.2 57% 21%;
+    --sidebar-border: 217.2 32.6% 17.5%;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    background: hsl(var(--muted));
+    color: hsl(var(--foreground));
+  }
+  a { color: inherit; }
+  .shell { display: flex; min-height: 100vh; }
+
+  /* ---- notice banner ---- */
+  .notice {
+    position: sticky; top: 0; z-index: 40;
+    background: hsl(var(--accent)); color: hsl(var(--accent-foreground));
+    font-size: 12.5px; padding: 8px 16px; text-align: center;
+    border-bottom: 1px solid hsl(var(--border));
+  }
+  .notice b { font-weight: 600; }
+
+  /* ---- sidebar ---- */
+  .sidebar {
+    width: 240px; flex-shrink: 0; background: hsl(var(--sidebar));
+    color: hsl(var(--sidebar-foreground)); border-right: 1px solid hsl(var(--sidebar-border));
+    padding: 16px 12px; position: sticky; top: 33px; height: calc(100vh - 33px); overflow-y: auto;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; padding: 6px 8px 18px; }
+  .brand img { height: 30px; width: auto; display: block; }
+  .nav-section { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em;
+    color: hsl(var(--muted-foreground)); padding: 14px 10px 6px; }
+  .nav-item {
+    display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-radius: 8px;
+    font-size: 13px; cursor: pointer; color: hsl(var(--sidebar-foreground)); text-decoration: none;
+  }
+  .nav-item:hover { background: hsl(var(--sidebar-accent)); }
+  .nav-item.active { background: hsl(var(--sidebar-accent)); color: hsl(var(--accent-foreground)); font-weight: 600; }
+  .nav-item .dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; opacity: .55; flex-shrink: 0; }
+  .nav-item.disabled { opacity: .5; cursor: default; }
+
+  /* ---- topbar ---- */
+  .main { flex: 1; min-width: 0; }
+  .topbar {
+    display: flex; align-items: center; gap: 12px; padding: 12px 24px;
+    border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--card));
+    position: sticky; top: 33px; z-index: 10;
+  }
+  .search {
+    flex: 1; max-width: 420px; display: flex; align-items: center; gap: 8px;
+    border: 1px solid hsl(var(--border)); border-radius: 8px; padding: 7px 10px;
+    color: hsl(var(--muted-foreground)); font-size: 13px; background: hsl(var(--background));
+  }
+  .search svg { flex-shrink: 0; }
+  .mic-btn { margin-left: auto; border: none; background: transparent; color: hsl(var(--muted-foreground)); cursor: pointer; display: flex; }
+  .mic-btn:hover { color: hsl(var(--primary)); }
+  .topbar-right { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+  .theme-toggle {
+    border: 1px solid hsl(var(--border)); background: hsl(var(--background)); border-radius: 999px;
+    padding: 5px 10px; font-size: 12px; cursor: pointer; color: hsl(var(--foreground));
+    display: flex; align-items: center; gap: 6px;
+  }
+  .avatar {
+    width: 30px; height: 30px; border-radius: 999px; background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground)); display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700;
+  }
+  .role-pill { font-size: 11.5px; color: hsl(var(--muted-foreground)); }
+
+  .content { padding: 22px 24px 60px; max-width: 1360px; }
+  .page { display: none; }
+  .page.active { display: block; }
+  .page-header { margin-bottom: 18px; }
+  .breadcrumb { font-size: 11.5px; color: hsl(var(--muted-foreground)); margin-bottom: 4px; }
+  .page-title { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+  .page-desc { font-size: 13px; color: hsl(var(--muted-foreground)); margin-top: 2px; }
+
+  /* ---- cards / grids ---- */
+  .card {
+    background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: var(--radius);
+    box-shadow: 0 1px 2px 0 rgb(16 24 40 / .04), 0 1px 3px 0 rgb(16 24 40 / .06);
+  }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi { padding: 16px; }
+  .kpi .label { font-size: 12px; color: hsl(var(--muted-foreground)); display: flex; align-items: center; justify-content: space-between; }
+  .kpi .value { font-size: 22px; font-weight: 700; margin-top: 6px; letter-spacing: -.01em; }
+  .kpi .delta { font-size: 11.5px; margin-top: 4px; font-weight: 600; }
+  .kpi .delta.up { color: hsl(var(--success)); }
+  .kpi .delta.down { color: hsl(var(--destructive)); }
+  .icon-chip { width: 30px; height: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center; background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); }
+
+  .two-col { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; margin-bottom: 18px; }
+  @media (max-width: 980px) { .two-col { grid-template-columns: 1fr; } }
+  .panel { padding: 16px 18px; margin-bottom: 14px; }
+  .panel-title { font-size: 13.5px; font-weight: 600; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
+  .panel-title small { font-weight: 400; color: hsl(var(--muted-foreground)); font-size: 11.5px; }
+
+  /* insight cards */
+  .insight { display: flex; gap: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid hsl(var(--border)); margin-bottom: 8px; }
+  .insight:last-child { margin-bottom: 0; }
+  .insight .bar { width: 3px; border-radius: 3px; flex-shrink: 0; }
+  .insight.critical { background: hsl(0 61% 52% / .06); } .insight.critical .bar { background: hsl(var(--destructive)); }
+  .insight.serious { background: hsl(17 82% 56% / .07); } .insight.serious .bar { background: hsl(var(--chart-2)); }
+  .insight.warning { background: hsl(40 96% 54% / .08); } .insight.warning .bar { background: hsl(var(--warning)); }
+  .insight.good { background: hsl(120 86% 34% / .06); } .insight.good .bar { background: hsl(var(--success)); }
+  .insight .body { flex: 1; }
+  .insight .t { font-size: 12.5px; font-weight: 600; }
+  .insight .d { font-size: 11.5px; color: hsl(var(--muted-foreground)); margin-top: 2px; line-height: 1.4; }
+  .insight .cta { font-size: 11px; font-weight: 600; color: hsl(var(--primary)); margin-top: 6px; display: inline-block; }
+
+  /* bars */
+  .barlist .row { display: flex; align-items: center; gap: 10px; font-size: 12px; margin-bottom: 9px; }
+  .barlist .row .name { width: 118px; flex-shrink: 0; color: hsl(var(--muted-foreground)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .barlist .track { flex: 1; height: 8px; border-radius: 999px; background: hsl(var(--muted)); overflow: hidden; }
+  .barlist .fill { height: 100%; border-radius: 999px; background: hsl(var(--chart-1)); }
+  .barlist .val { width: 42px; text-align: right; font-weight: 600; flex-shrink: 0; }
+
+  /* badges */
+  .badge { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .badge.success { background: hsl(120 86% 34% / .12); color: hsl(120 60% 26%); }
+  .badge.warning { background: hsl(40 96% 54% / .18); color: hsl(28 80% 30%); }
+  .badge.destructive { background: hsl(0 61% 52% / .12); color: hsl(0 61% 45%); }
+  .badge.muted { background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); }
+  .badge.accent { background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); }
+
+  /* table */
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: hsl(var(--muted-foreground)); padding: 9px 14px; border-bottom: 1px solid hsl(var(--border)); }
+  td { padding: 10px 14px; border-bottom: 1px solid hsl(var(--border)); vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  .cell-primary { font-weight: 600; }
+  .cell-sub { font-size: 11px; color: hsl(var(--muted-foreground)); }
+  .toolbar { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid hsl(var(--border)); flex-wrap: wrap; }
+  .btn {
+    border: 1px solid hsl(var(--border)); background: hsl(var(--background)); border-radius: 8px;
+    padding: 6px 12px; font-size: 12.5px; font-weight: 600; cursor: default; color: hsl(var(--foreground));
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn.primary { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); border-color: transparent; }
+  .chip { border: 1px solid hsl(var(--border)); border-radius: 999px; padding: 4px 10px; font-size: 11.5px; color: hsl(var(--muted-foreground)); }
+  .searchbox { flex: 1; min-width: 160px; border: 1px solid hsl(var(--border)); border-radius: 8px; padding: 6px 10px; font-size: 12.5px; color: hsl(var(--muted-foreground)); background: hsl(var(--background)); }
+
+  /* card grid (clients) */
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .client-card { padding: 14px; }
+  .client-card .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .client-card .cname { font-weight: 600; font-size: 13px; }
+  .client-card .cindustry { font-size: 11px; color: hsl(var(--muted-foreground)); margin-top: 1px; }
+  .client-card .metrics { display: flex; gap: 14px; margin-top: 12px; }
+  .client-card .metrics div { font-size: 11px; color: hsl(var(--muted-foreground)); }
+  .client-card .metrics b { display: block; font-size: 14px; color: hsl(var(--foreground)); }
+  .maplink { font-size: 11px; color: hsl(var(--primary)); margin-top: 10px; display: inline-flex; align-items: center; gap: 4px; }
+
+  /* kanban */
+  .kanban { display: grid; grid-template-columns: repeat(5, minmax(190px,1fr)); gap: 10px; overflow-x: auto; }
+  .kcol { background: hsl(var(--muted) / .5); border-radius: 10px; padding: 10px; min-height: 120px; }
+  .kcol h4 { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: hsl(var(--muted-foreground)); margin: 2px 4px 10px; display: flex; justify-content: space-between; }
+  .kcard { background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: 8px; padding: 9px 10px; margin-bottom: 8px; font-size: 12px; box-shadow: 0 1px 2px rgb(16 24 40 / .04); }
+  .kcard .name { font-weight: 600; }
+  .kcard .meta { color: hsl(var(--muted-foreground)); font-size: 11px; margin-top: 3px; }
+  .kcard .amt { font-weight: 700; margin-top: 6px; font-size: 12px; }
+
+  /* assistant */
+  .assistant-fab {
+    position: fixed; right: 22px; bottom: 22px; width: 52px; height: 52px; border-radius: 999px;
+    background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); display: flex; align-items: center;
+    justify-content: center; box-shadow: 0 8px 24px rgb(16 24 40 / .25); cursor: pointer; z-index: 50; border: none;
+  }
+  .assistant-panel {
+    position: fixed; right: 22px; bottom: 86px; width: 320px; max-height: 420px; background: hsl(var(--card));
+    border: 1px solid hsl(var(--border)); border-radius: 14px; box-shadow: 0 12px 36px rgb(16 24 40 / .18);
+    display: none; flex-direction: column; overflow: hidden; z-index: 50;
+  }
+  .assistant-panel.open { display: flex; }
+  .assistant-head { padding: 12px 14px; border-bottom: 1px solid hsl(var(--border)); font-size: 12.5px; font-weight: 700; display:flex; align-items:center; gap:8px; }
+  .assistant-body { flex: 1; overflow-y: auto; padding: 12px 14px; font-size: 12.5px; }
+  .assistant-msg { margin-bottom: 10px; line-height: 1.45; }
+  .assistant-msg.bot { color: hsl(var(--foreground)); }
+  .assistant-msg.user { color: hsl(var(--primary)); font-weight: 600; text-align: right; }
+  .assistant-suggest { border: 1px solid hsl(var(--border)); border-radius: 999px; padding: 5px 10px; font-size: 11px; margin: 3px 4px 0 0; display: inline-block; cursor: pointer; color: hsl(var(--muted-foreground)); }
+  .assistant-suggest:hover { border-color: hsl(var(--primary)); color: hsl(var(--primary)); }
+  .assistant-foot { border-top: 1px solid hsl(var(--border)); padding: 8px 10px; font-size: 11.5px; color: hsl(var(--muted-foreground)); }
+
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { background: hsl(var(--border)); border-radius: 999px; }
+</style>
+</head>
+<body>
+
+<div class="notice">
+  🔎 <b>Static visual preview</b> — demo screens with sample data, for a quick look without running the project.
+  The real application is a full Next.js + PostgreSQL app (source delivered separately) — see the README for local setup.
+</div>
+
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="data:image/png;base64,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" alt="Blessing Enterprises — Workforce &amp; HR Solutions" />
+    </div>
+
+    <div class="nav-section">Overview</div>
+    <a class="nav-item active" data-page="dashboard">📊<span>Dashboard</span></a>
+
+    <div class="nav-section">Workforce</div>
+    <a class="nav-item" data-page="employees">🧑‍💼<span>Employees</span></a>
+    <a class="nav-item" data-page="recruitment">🧲<span>Recruitment</span></a>
+    <a class="nav-item" data-page="verification">🛡️<span>Verification</span></a>
+    <a class="nav-item" data-page="attendance">🕒<span>Attendance</span></a>
+    <a class="nav-item" data-page="leave">🗓️<span>Leave</span></a>
+    <a class="nav-item" data-page="cases">🗂️<span>Employee Cases</span></a>
+
+    <div class="nav-section">Clients</div>
+    <a class="nav-item" data-page="clients">🏢<span>Client CRM</span></a>
+    <a class="nav-item" data-page="deployment">🚚<span>Deployment</span></a>
+    <a class="nav-item" data-page="sales">📈<span>Sales Pipeline</span></a>
+
+    <div class="nav-section">Money</div>
+    <a class="nav-item" data-page="payroll">💰<span>Payroll</span></a>
+    <a class="nav-item" data-page="finance">🧾<span>Finance</span></a>
+
+    <div class="nav-section">Other</div>
+    <a class="nav-item" data-page="legal">⚖️<span>Legal &amp; Compliance</span></a>
+    <a class="nav-item" data-page="documents">📄<span>Documents</span></a>
+    <a class="nav-item" data-page="assets">🎒<span>Assets</span></a>
+    <a class="nav-item" data-page="helpdesk">🎧<span>Helpdesk</span></a>
+    <a class="nav-item" data-page="portal">🔐<span>Client / Employee Portal</span></a>
+    <a class="nav-item" data-page="settings">⚙️<span>Settings</span></a>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Search employees, clients, invoices, pages…</span>
+        <button class="mic-btn" title="Voice search (demo)" onclick="alert('Voice search uses the browser Web Speech API in the live app — click the mic on the real search bar and speak your query.')">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+        </button>
+      </div>
+      <div class="topbar-right">
+        <button class="theme-toggle" onclick="toggleTheme()">🌓 <span id="theme-label">Dark mode</span></button>
+        <span class="role-pill">Super Admin</span>
+        <div class="avatar">SA</div>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <!-- ===================== DASHBOARD ===================== -->
+      <section class="page active" id="page-dashboard">
+        <div class="page-header">
+          <div class="breadcrumb">Overview</div>
+          <div class="page-title">Dashboard</div>
+          <div class="page-desc">Saturday, 1 August 2026 · Company-wide snapshot</div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Active employees<span class="icon-chip">🧑‍💼</span></div><div class="value">3,012</div><div class="delta up">▲ 2.1% vs last month</div></div>
+          <div class="card kpi"><div class="label">Active clients<span class="icon-chip">🏢</span></div><div class="value">37</div><div class="delta up">▲ 3 new this quarter</div></div>
+          <div class="card kpi"><div class="label">Present today<span class="icon-chip">✅</span></div><div class="value">94.2%</div><div class="delta down">▼ 1.3% vs yesterday</div></div>
+          <div class="card kpi"><div class="label">Monthly revenue<span class="icon-chip">💰</span></div><div class="value">PKR 48.6M</div><div class="delta up">▲ 6.4% MoM</div></div>
+          <div class="card kpi"><div class="label">Outstanding receivables<span class="icon-chip">🧾</span></div><div class="value">PKR 11.2M</div><div class="delta down">3 invoices overdue</div></div>
+          <div class="card kpi"><div class="label">Open helpdesk tickets<span class="icon-chip">🎧</span></div><div class="value">9</div><div class="delta up">2 breaching SLA</div></div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <div class="card panel">
+              <div class="panel-title">Workforce by client<small>Top deployments</small></div>
+              <div class="barlist">
+                <div class="row"><span class="name">Al-Karam Textiles</span><div class="track"><div class="fill" style="width:88%"></div></div><span class="val">412</span></div>
+                <div class="row"><span class="name">Interloop Ltd</span><div class="track"><div class="fill" style="width:71%"></div></div><span class="val">334</span></div>
+                <div class="row"><span class="name">Nishat Chunian</span><div class="track"><div class="fill" style="width:58%"></div></div><span class="val">271</span></div>
+                <div class="row"><span class="name">Service Sales Corp</span><div class="track"><div class="fill" style="width:47%"></div></div><span class="val">219</span></div>
+                <div class="row"><span class="name">Descon Engineering</span><div class="track"><div class="fill" style="width:39%"></div></div><span class="val">182</span></div>
+                <div class="row"><span class="name">Fatima Fertilizer</span><div class="track"><div class="fill" style="width:31%"></div></div><span class="val">145</span></div>
+              </div>
+            </div>
+            <div class="card panel">
+              <div class="panel-title">Revenue vs. payroll cost — last 6 months</div>
+              <svg viewBox="0 0 560 150" width="100%" height="150">
+                <g font-size="9" fill="hsl(215 16% 47%)">
+                  <text x="0" y="145">Mar</text><text x="93" y="145">Apr</text><text x="186" y="145">May</text>
+                  <text x="279" y="145">Jun</text><text x="372" y="145">Jul</text><text x="465" y="145">Aug</text>
+                </g>
+                <polyline fill="none" stroke="hsl(212.8 67.7% 50.2%)" stroke-width="2.5"
+                  points="10,90 103,78 196,82 289,60 382,52 475,30" />
+                <polyline fill="none" stroke="hsl(17 82.1% 56.3%)" stroke-width="2.5" stroke-dasharray="4 3"
+                  points="10,105 103,100 196,98 289,95 382,90 475,86" />
+                <g fill="hsl(212.8 67.7% 50.2%)"><circle cx="10" cy="90" r="3"/><circle cx="103" cy="78" r="3"/><circle cx="196" cy="82" r="3"/><circle cx="289" cy="60" r="3"/><circle cx="382" cy="52" r="3"/><circle cx="475" cy="30" r="3"/></g>
+              </svg>
+              <div style="display:flex;gap:16px;font-size:11px;color:hsl(215 16% 47%);margin-top:4px;">
+                <span>● Revenue</span><span style="color:hsl(17 82% 56%)">- - Payroll &amp; costs</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="card panel">
+              <div class="panel-title">AI insights<small>rule engine, live figures</small></div>
+              <div class="insight serious">
+                <div class="bar"></div>
+                <div class="body">
+                  <div class="t">Receivables are 1.4× this month's invoicing</div>
+                  <div class="d">PKR 11.2M is outstanding across 3 invoices. Wages go out on a fixed date regardless of collection.</div>
+                  <span class="cta">Chase receivables →</span>
+                </div>
+              </div>
+              <div class="insight warning">
+                <div class="bar"></div>
+                <div class="body">
+                  <div class="t">18 workers have no attendance record today</div>
+                  <div class="d">Unmarked days flow straight into payroll as absent deductions.</div>
+                  <span class="cta">Mark attendance →</span>
+                </div>
+              </div>
+              <div class="insight critical">
+                <div class="bar"></div>
+                <div class="body">
+                  <div class="t">2 statutory filings past due</div>
+                  <div class="d">Overdue EOBI / SESSI filings attract penalties and surface in client audits.</div>
+                  <span class="cta">Open compliance calendar →</span>
+                </div>
+              </div>
+              <div class="insight good">
+                <div class="bar"></div>
+                <div class="body">
+                  <div class="t">Attrition holding at 2.1% MTD</div>
+                  <div class="d">Inside the normal band — no urgent replacement sourcing needed this week.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card panel">
+              <div class="panel-title">Status mix — verifications</div>
+              <svg viewBox="0 0 120 120" width="110" height="110" style="display:block;margin:0 auto;">
+                <circle cx="60" cy="60" r="46" fill="none" stroke="hsl(210 40% 92%)" stroke-width="16"/>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="hsl(120 86% 34%)" stroke-width="16"
+                  stroke-dasharray="216 289" stroke-dashoffset="0" transform="rotate(-90 60 60)"/>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="hsl(40.8 95.7% 53.9%)" stroke-width="16"
+                  stroke-dasharray="52 289" stroke-dashoffset="-216" transform="rotate(-90 60 60)"/>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="hsl(0 61% 52%)" stroke-width="16"
+                  stroke-dasharray="21 289" stroke-dashoffset="-268" transform="rotate(-90 60 60)"/>
+              </svg>
+              <div style="font-size:11px;margin-top:10px;display:flex;flex-direction:column;gap:4px;">
+                <span>🟢 Cleared — 75%</span><span>🟡 Pending — 18%</span><span>🔴 Flagged — 7%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== EMPLOYEES ===================== -->
+      <section class="page" id="page-employees">
+        <div class="page-header">
+          <div class="breadcrumb">HR &amp; Workforce</div>
+          <div class="page-title">Employees</div>
+          <div class="page-desc">3,012 active · 3,412 total records</div>
+        </div>
+        <div class="card">
+          <div class="toolbar">
+            <input class="searchbox" placeholder="Search name, code, CNIC…" />
+            <span class="chip">Status: All</span>
+            <span class="chip">Department: All</span>
+            <span class="chip">Client: All</span>
+            <button class="btn primary" style="margin-left:auto">＋ Add employee</button>
+          </div>
+          <table>
+            <thead><tr><th>Employee</th><th>Department</th><th>Deployed at</th><th>Designation</th><th>Status</th></tr></thead>
+            <tbody id="employees-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== CLIENTS ===================== -->
+      <section class="page" id="page-clients">
+        <div class="page-header">
+          <div class="breadcrumb">Clients</div>
+          <div class="page-title">Client CRM</div>
+          <div class="page-desc">37 active accounts across 9 industries</div>
+        </div>
+        <div class="card-grid" id="clients-grid"></div>
+      </section>
+
+      <!-- ===================== PAYROLL ===================== -->
+      <section class="page" id="page-payroll">
+        <div class="page-header">
+          <div class="breadcrumb">Money</div>
+          <div class="page-title">Payroll — July 2026 run</div>
+          <div class="page-desc">Status: <span class="badge success">PAID</span> · Processed 2 Aug 2026</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Gross payout</div><div class="value">PKR 41.8M</div></div>
+          <div class="card kpi"><div class="label">Total deductions</div><div class="value">PKR 3.1M</div></div>
+          <div class="card kpi"><div class="label">Net payable</div><div class="value">PKR 38.7M</div></div>
+          <div class="card kpi"><div class="label">EOBI + SESSI</div><div class="value">PKR 1.4M</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Payslip lines</b><span class="chip" style="margin-left:auto">2,948 employees</span></div>
+          <table>
+            <thead><tr><th>Employee</th><th>Basic</th><th>Allowances</th><th>Deductions</th><th>Net pay</th></tr></thead>
+            <tbody id="payroll-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== RECRUITMENT ===================== -->
+      <section class="page" id="page-recruitment">
+        <div class="page-header">
+          <div class="breadcrumb">Workforce</div>
+          <div class="page-title">Recruitment pipeline</div>
+          <div class="page-desc">12 open requisitions · 214 active candidates</div>
+        </div>
+        <div class="kanban">
+          <div class="kcol"><h4>Sourcing <span>38</span></h4>
+            <div class="kcard"><div class="name">Ahmed Raza</div><div class="meta">Security Guard · Interloop</div></div>
+            <div class="kcard"><div class="name">Bilal Hussain</div><div class="meta">Machine Operator · Al-Karam</div></div>
+            <div class="kcard"><div class="name">Sana Yousaf</div><div class="meta">Housekeeping · Fatima Fert.</div></div>
+          </div>
+          <div class="kcol"><h4>Screening <span>26</span></h4>
+            <div class="kcard"><div class="name">Kamran Ali</div><div class="meta">Forklift Driver · Descon</div></div>
+            <div class="kcard"><div class="name">Nida Parveen</div><div class="meta">Data Entry · Head Office</div></div>
+          </div>
+          <div class="kcol"><h4>Interview <span>14</span></h4>
+            <div class="kcard"><div class="name">Waqas Ahmed</div><div class="meta">Round 2 · Tomorrow 11:00 AM</div></div>
+            <div class="kcard"><div class="name">Hina Shahid</div><div class="meta">Round 1 · Today 3:30 PM</div></div>
+          </div>
+          <div class="kcol"><h4>Offer <span>7</span></h4>
+            <div class="kcard"><div class="name">Faisal Mehmood</div><div class="meta">Awaiting signature</div></div>
+          </div>
+          <div class="kcol"><h4>Hired <span>21</span></h4>
+            <div class="kcard"><div class="name">Zainab Bibi</div><div class="meta">Joins 5 Aug</div></div>
+            <div class="kcard"><div class="name">Usman Tariq</div><div class="meta">Joins 4 Aug</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SALES ===================== -->
+      <section class="page" id="page-sales">
+        <div class="page-header">
+          <div class="breadcrumb">Clients</div>
+          <div class="page-title">Sales pipeline</div>
+          <div class="page-desc">8 open deals · PKR 62M in-flight</div>
+        </div>
+        <div class="kanban">
+          <div class="kcol"><h4>Discovery <span>3</span></h4>
+            <div class="kcard"><div class="name">Sapphire Textiles</div><div class="meta">120 headcount · Lahore</div><div class="amt">PKR 5.4M</div></div>
+          </div>
+          <div class="kcol"><h4>Proposal sent <span>2</span></h4>
+            <div class="kcard"><div class="name">Ghani Glass</div><div class="meta">80 headcount · Karachi</div><div class="amt">PKR 3.9M</div></div>
+          </div>
+          <div class="kcol"><h4>Negotiation <span>2</span></h4>
+            <div class="kcard"><div class="name">Lucky Cement</div><div class="meta">210 headcount · Pezu</div><div class="amt">PKR 11.2M</div></div>
+          </div>
+          <div class="kcol"><h4>Contract review <span>1</span></h4>
+            <div class="kcard"><div class="name">Engro Foods</div><div class="meta">150 headcount · Sukkur</div><div class="amt">PKR 8.7M</div></div>
+          </div>
+          <div class="kcol"><h4>Won <span>4</span></h4>
+            <div class="kcard"><div class="name">Master Textile</div><div class="meta">Signed 28 Jul</div><div class="amt">PKR 6.1M</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== VERIFICATION ===================== -->
+      <section class="page" id="page-verification">
+        <div class="page-header">
+          <div class="breadcrumb">Workforce</div>
+          <div class="page-title">Verification</div>
+          <div class="page-desc">Police &amp; NADRA background checks</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Pending police</div><div class="value">64</div></div>
+          <div class="card kpi"><div class="label">Pending NADRA</div><div class="value">21</div></div>
+          <div class="card kpi"><div class="label">Cleared this month</div><div class="value">118</div></div>
+          <div class="card kpi"><div class="label">Flagged</div><div class="value">7</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Verification requests</b><span class="chip" style="margin-left:auto">92 open</span></div>
+          <table>
+            <thead><tr><th>Employee</th><th>Type</th><th>Submitted</th><th>Status</th></tr></thead>
+            <tbody id="verification-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== ATTENDANCE ===================== -->
+      <section class="page" id="page-attendance">
+        <div class="page-header">
+          <div class="breadcrumb">Workforce</div>
+          <div class="page-title">Attendance</div>
+          <div class="page-desc">Today · 1 August 2026</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Present</div><div class="value">2,838</div></div>
+          <div class="card kpi"><div class="label">Absent</div><div class="value">94</div></div>
+          <div class="card kpi"><div class="label">Late</div><div class="value">62</div></div>
+          <div class="card kpi"><div class="label">On leave</div><div class="value">18</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Today's register</b><span class="chip" style="margin-left:auto">Site: All</span></div>
+          <table>
+            <thead><tr><th>Employee</th><th>Site</th><th>Check-in</th><th>Check-out</th><th>Status</th></tr></thead>
+            <tbody id="attendance-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== LEAVE ===================== -->
+      <section class="page" id="page-leave">
+        <div class="page-header">
+          <div class="breadcrumb">Workforce</div>
+          <div class="page-title">Leave</div>
+          <div class="page-desc">Requests &amp; balances</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Pending requests</div><div class="value">23</div></div>
+          <div class="card kpi"><div class="label">Approved this month</div><div class="value">156</div></div>
+          <div class="card kpi"><div class="label">On leave today</div><div class="value">18</div></div>
+          <div class="card kpi"><div class="label">Avg. balance</div><div class="value">9.4 days</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Leave requests</b></div>
+          <table>
+            <thead><tr><th>Employee</th><th>Type</th><th>Dates</th><th>Days</th><th>Status</th></tr></thead>
+            <tbody id="leave-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== EMPLOYEE CASES ===================== -->
+      <section class="page" id="page-cases">
+        <div class="page-header">
+          <div class="breadcrumb">Human Resources</div>
+          <div class="page-title">Employee Cases</div>
+          <div class="page-desc">Inquiries, resignations, leave/attendance/salary issues, complaints and more — search → create → assign approver → review → approve/reject → close.</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Open cases</div><div class="value">27</div></div>
+          <div class="card kpi"><div class="label">Closed cases</div><div class="value">16</div></div>
+          <div class="card kpi"><div class="label">Overdue follow-up</div><div class="value">5</div></div>
+          <div class="card kpi"><div class="label">Due for follow-up (3 days)</div><div class="value">8</div></div>
+        </div>
+        <div class="two-col" style="margin-bottom:14px;">
+          <div class="card panel" style="margin-bottom:0;">
+            <div class="panel-title">Cases by category</div>
+            <div id="cases-by-category" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          </div>
+          <div class="card panel" style="margin-bottom:0;">
+            <div class="panel-title">Cases by status</div>
+            <div id="cases-by-status" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="toolbar">
+            <input class="searchbox" placeholder="Search by employee, case number…" style="max-width:260px;" />
+            <span class="chip">Type: All</span>
+            <span class="chip">Priority: All</span>
+            <span class="chip">Status: All</span>
+            <button class="btn primary" style="margin-left:auto">＋ New case</button>
+          </div>
+          <table>
+            <thead><tr><th>Case</th><th>Type</th><th>Priority</th><th>Approver</th><th>Next follow-up</th><th>Status</th></tr></thead>
+            <tbody id="cases-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== DEPLOYMENT ===================== -->
+      <section class="page" id="page-deployment">
+        <div class="page-header">
+          <div class="breadcrumb">Clients</div>
+          <div class="page-title">Deployment</div>
+          <div class="page-desc">Active worker-to-site assignments</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Deployed</div><div class="value">2,712</div></div>
+          <div class="card kpi"><div class="label">On bench</div><div class="value">96</div></div>
+          <div class="card kpi"><div class="label">Transfers this month</div><div class="value">31</div></div>
+          <div class="card kpi"><div class="label">Replacement requests</div><div class="value">8</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Deployments</b></div>
+          <table>
+            <thead><tr><th>Employee</th><th>Client</th><th>Site</th><th>Shift</th><th>Status</th></tr></thead>
+            <tbody id="deployment-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== FINANCE ===================== -->
+      <section class="page" id="page-finance">
+        <div class="page-header">
+          <div class="breadcrumb">Money</div>
+          <div class="page-title">Finance</div>
+          <div class="page-desc">Invoices, expenses &amp; vendor payments</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Invoiced this month</div><div class="value">PKR 48.6M</div></div>
+          <div class="card kpi"><div class="label">Collected</div><div class="value">PKR 37.4M</div></div>
+          <div class="card kpi"><div class="label">Expenses (MTD)</div><div class="value">PKR 6.1M</div></div>
+          <div class="card kpi"><div class="label">Budget utilisation</div><div class="value">71%</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Recent invoices</b></div>
+          <table>
+            <thead><tr><th>Invoice</th><th>Client</th><th>Issued</th><th>Total</th><th>Status</th></tr></thead>
+            <tbody id="finance-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== LEGAL & COMPLIANCE ===================== -->
+      <section class="page" id="page-legal">
+        <div class="page-header">
+          <div class="breadcrumb">Other</div>
+          <div class="page-title">Legal &amp; Compliance</div>
+          <div class="page-desc">Statutory filings, cases &amp; court hearings</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Open legal cases</div><div class="value">4</div></div>
+          <div class="card kpi"><div class="label">Upcoming hearings</div><div class="value">2</div></div>
+          <div class="card kpi"><div class="label">Compliance tasks due (30d)</div><div class="value">11</div></div>
+          <div class="card kpi"><div class="label">Overdue filings</div><div class="value">2</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Compliance calendar</b></div>
+          <table>
+            <thead><tr><th>Filing</th><th>Authority</th><th>Due date</th><th>Status</th><th></th></tr></thead>
+            <tbody id="legal-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== DOCUMENTS ===================== -->
+      <section class="page" id="page-documents">
+        <div class="page-header">
+          <div class="breadcrumb">Other</div>
+          <div class="page-title">Documents</div>
+          <div class="page-desc">CNICs, contracts &amp; certifications on file</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Total documents</div><div class="value">4,180</div></div>
+          <div class="card kpi"><div class="label">Expiring in 30 days</div><div class="value">12</div></div>
+          <div class="card kpi"><div class="label">Missing (required)</div><div class="value">34</div></div>
+          <div class="card kpi"><div class="label">Uploaded this week</div><div class="value">57</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Expiring soon</b></div>
+          <table>
+            <thead><tr><th>Document</th><th>Employee</th><th>Category</th><th>Expires</th></tr></thead>
+            <tbody id="documents-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== ASSETS ===================== -->
+      <section class="page" id="page-assets">
+        <div class="page-header">
+          <div class="breadcrumb">Other</div>
+          <div class="page-title">Assets</div>
+          <div class="page-desc">Uniforms, equipment &amp; vehicles</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Total assets</div><div class="value">612</div></div>
+          <div class="card kpi"><div class="label">Issued</div><div class="value">401</div></div>
+          <div class="card kpi"><div class="label">In stock</div><div class="value">189</div></div>
+          <div class="card kpi"><div class="label">Under repair</div><div class="value">22</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Assignments</b></div>
+          <table>
+            <thead><tr><th>Asset</th><th>Category</th><th>Assigned to</th><th>Issued on</th><th>Status</th></tr></thead>
+            <tbody id="assets-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== HELPDESK ===================== -->
+      <section class="page" id="page-helpdesk">
+        <div class="page-header">
+          <div class="breadcrumb">Other</div>
+          <div class="page-title">Helpdesk</div>
+          <div class="page-desc">Internal &amp; client support tickets</div>
+        </div>
+        <div class="kpi-grid">
+          <div class="card kpi"><div class="label">Open tickets</div><div class="value">9</div></div>
+          <div class="card kpi"><div class="label">Breaching SLA</div><div class="value">2</div></div>
+          <div class="card kpi"><div class="label">Resolved this week</div><div class="value">41</div></div>
+          <div class="card kpi"><div class="label">Avg. resolution</div><div class="value">6.4 hrs</div></div>
+        </div>
+        <div class="card">
+          <div class="toolbar"><b style="font-size:12.5px">Tickets</b></div>
+          <table>
+            <thead><tr><th>Ticket</th><th>Raised by</th><th>Category</th><th>Priority</th><th>Status</th></tr></thead>
+            <tbody id="helpdesk-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== PORTAL ===================== -->
+      <section class="page" id="page-portal">
+        <div class="page-header">
+          <div class="breadcrumb">Other</div>
+          <div class="page-title">Client / Employee Portal</div>
+          <div class="page-desc">What clients and employees see when they log in</div>
+        </div>
+        <div class="two-col">
+          <div class="card panel">
+            <div class="panel-title">Client portal — Al-Karam Textiles<small>invoices &amp; workforce</small></div>
+            <table>
+              <thead><tr><th>Invoice</th><th>Due</th><th>Balance</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td class="cell-primary">INV-2026-0142</td><td>10 Aug 2026</td><td>PKR 1.8M</td><td><span class="badge warning">SENT</span></td></tr>
+                <tr><td class="cell-primary">INV-2026-0119</td><td>10 Jul 2026</td><td>PKR 0</td><td><span class="badge success">PAID</span></td></tr>
+                <tr><td class="cell-primary">INV-2026-0098</td><td>10 Jun 2026</td><td>PKR 0</td><td><span class="badge success">PAID</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card panel">
+            <div class="panel-title">Employee self-service<small>demo employee</small></div>
+            <div class="insight good"><div class="bar"></div><div class="body"><div class="t">Leave balance</div><div class="d">Casual 6 · Sick 8 · Annual 12 days remaining</div></div></div>
+            <div class="insight warning"><div class="bar"></div><div class="body"><div class="t">Latest payslip</div><div class="d">July 2026 — PKR 38,450 net, ready to download</div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SETTINGS ===================== -->
+      <section class="page" id="page-settings">
+        <div class="page-header">
+          <div class="breadcrumb">Other</div>
+          <div class="page-title">Settings &amp; Administration</div>
+          <div class="page-desc">Users, roles, organisation &amp; automation</div>
+        </div>
+        <div class="two-col">
+          <div class="card panel">
+            <div class="panel-title">Roles<small>13 roles configured</small></div>
+            <table>
+              <thead><tr><th>Role</th><th>Users</th><th>Access</th></tr></thead>
+              <tbody>
+                <tr><td class="cell-primary">Super Admin</td><td>1</td><td><span class="badge accent">All modules</span></td></tr>
+                <tr><td class="cell-primary">HR Manager</td><td>3</td><td><span class="badge accent">HR · Recruitment · Leave</span></td></tr>
+                <tr><td class="cell-primary">Payroll Officer</td><td>2</td><td><span class="badge accent">Payroll · Finance (RO)</span></td></tr>
+                <tr><td class="cell-primary">Client Manager</td><td>4</td><td><span class="badge accent">Clients · Sales · Deployment</span></td></tr>
+                <tr><td class="cell-primary">Client Portal</td><td>37</td><td><span class="badge muted">Own client data only</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card panel">
+            <div class="panel-title">Automation<small>notification rules</small></div>
+            <div class="insight good"><div class="bar"></div><div class="body"><div class="t">Contract expiry reminders</div><div class="d">30 / 15 / 7 days before expiry — email + WhatsApp</div></div></div>
+            <div class="insight good"><div class="bar"></div><div class="body"><div class="t">Payslip generation</div><div class="d">Auto-emailed to employees on payroll approval</div></div></div>
+            <div class="insight warning"><div class="bar"></div><div class="body"><div class="t">Document expiry monitor</div><div class="d">CNIC / certification expiry — SMS 14 days prior</div></div></div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<button class="assistant-fab" onclick="toggleAssistant()" title="Ask Blessing (demo)">💬</button>
+<div class="assistant-panel" id="assistant-panel">
+  <div class="assistant-head">🤖 Ask Blessing <span style="font-weight:400;color:hsl(var(--muted-foreground));font-size:11px;">(demo)</span></div>
+  <div class="assistant-body" id="assistant-body">
+    <div class="assistant-msg bot">Hi! In the live app I answer questions like these using your real, live data — try one:</div>
+    <div>
+      <span class="assistant-suggest" onclick="askDemo('headcount')">How many active employees?</span>
+      <span class="assistant-suggest" onclick="askDemo('receivables')">Outstanding receivables?</span>
+      <span class="assistant-suggest" onclick="askDemo('compliance')">Any overdue filings?</span>
+    </div>
+  </div>
+  <div class="assistant-foot">Static demo — no live data connected.</div>
+</div>
+
+<script>
+  // ---- nav / tabs ----
+  document.querySelectorAll('.nav-item[data-page]').forEach(el => {
+    el.addEventListener('click', () => {
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      el.classList.add('active');
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page-' + el.dataset.page).classList.add('active');
+    });
+  });
+
+  // ---- theme toggle ----
+  function toggleTheme() {
+    const isDark = document.documentElement.classList.toggle('dark');
+    document.getElementById('theme-label').textContent = isDark ? 'Light mode' : 'Dark mode';
+  }
+
+  // ---- assistant ----
+  function toggleAssistant() { document.getElementById('assistant-panel').classList.toggle('open'); }
+  const ANSWERS = {
+    headcount: "3,012 employees are currently active across 37 clients — 80 on probation, 40 flagged as bench (no active deployment).",
+    receivables: "PKR 11.2M is outstanding, 1.4× this month's invoicing. 3 invoices are overdue.",
+    compliance: "2 statutory filings (EOBI, SESSI) are past due for July. Everything else is filed on time.",
+  };
+  function askDemo(key) {
+    const body = document.getElementById('assistant-body');
+    const q = document.querySelector(`.assistant-suggest[onclick="askDemo('${key}')"]`).textContent;
+    body.insertAdjacentHTML('beforeend', `<div class="assistant-msg user">${q}</div><div class="assistant-msg bot">${ANSWERS[key]}</div>`);
+    body.scrollTop = body.scrollHeight;
+  }
+
+  // ---- sample data (rendered client-side so the file stays easy to skim/edit) ----
+  const DEPARTMENTS = ['Security', 'Housekeeping', 'Production', 'Logistics', 'Maintenance', 'Admin'];
+  const DESIGNATIONS = ['Security Guard', 'Machine Operator', 'Forklift Driver', 'Office Boy', 'Technician', 'Supervisor'];
+  const CLIENTS_LIST = [
+    ['Al-Karam Textiles', 'Textiles', 'Lahore', 412, 'ACTIVE'],
+    ['Interloop Ltd', 'Textiles', 'Faisalabad', 334, 'ACTIVE'],
+    ['Nishat Chunian', 'Textiles', 'Lahore', 271, 'ACTIVE'],
+    ['Service Sales Corp', 'Retail', 'Karachi', 219, 'ACTIVE'],
+    ['Descon Engineering', 'Engineering', 'Lahore', 182, 'ACTIVE'],
+    ['Fatima Fertilizer', 'Chemicals', 'Sadiqabad', 145, 'ACTIVE'],
+    ['Lucky Cement', 'Cement', 'Pezu', 96, 'ACTIVE'],
+    ['Ghani Glass', 'Glass', 'Karachi', 74, 'ONBOARDING'],
+    ['Sapphire Textiles', 'Textiles', 'Lahore', 0, 'PROSPECT'],
+  ];
+  const NAMES = ['Ahmed Raza','Bilal Hussain','Sana Yousaf','Kamran Ali','Nida Parveen','Waqas Ahmed','Hina Shahid','Faisal Mehmood','Zainab Bibi','Usman Tariq','Rabia Sultana','Imran Khalid','Farhan Sheikh','Ayesha Noor','Junaid Iqbal'];
+  const STATUS_TONE = {
+    ACTIVE: 'success', PROBATION: 'warning', ON_LEAVE: 'warning', BENCH: 'muted', RESIGNED: 'destructive',
+    ONBOARDING: 'warning', PROSPECT: 'muted', PENDING: 'warning', CLEARED: 'success', FLAGGED: 'destructive',
+    PRESENT: 'success', LATE: 'warning', ABSENT: 'destructive', HALF_DAY: 'warning', APPROVED: 'success',
+    REJECTED: 'destructive', PAID: 'success', SENT: 'warning', PARTIALLY_PAID: 'warning', OVERDUE: 'destructive',
+    SUBMITTED: 'warning', ISSUED: 'warning', IN_STOCK: 'success', UNDER_REPAIR: 'warning', OPEN: 'warning',
+    IN_PROGRESS: 'warning', ESCALATED: 'destructive', RESOLVED: 'success', CLOSED: 'muted',
+    UNDER_REVIEW: 'warning', PENDING_INFORMATION: 'warning',
+  };
+
+  const empRows = NAMES.map((n, i) => {
+    const status = i % 9 === 0 ? 'PROBATION' : i % 11 === 0 ? 'ON_LEAVE' : i % 13 === 0 ? 'BENCH' : 'ACTIVE';
+    return `<tr>
+      <td><div class="cell-primary">${n}</div><div class="cell-sub">BE-${(1000+i*7)}</div></td>
+      <td>${DEPARTMENTS[i % DEPARTMENTS.length]}</td>
+      <td>${CLIENTS_LIST[i % (CLIENTS_LIST.length-2)][0]}</td>
+      <td>${DESIGNATIONS[i % DESIGNATIONS.length]}</td>
+      <td><span class="badge ${STATUS_TONE[status]}">${status.replace('_',' ')}</span></td>
+    </tr>`;
+  }).join('');
+  document.getElementById('employees-tbody').innerHTML = empRows;
+
+  const payRows = NAMES.slice(0, 10).map((n, i) => {
+    const basic = 32000 + (i % 5) * 3000;
+    const allow = 6000 + (i % 4) * 1500;
+    const ded = 900 + (i % 3) * 400;
+    const net = basic + allow - ded;
+    return `<tr><td class="cell-primary">${n}</td><td>PKR ${basic.toLocaleString()}</td><td>PKR ${allow.toLocaleString()}</td><td>PKR ${ded.toLocaleString()}</td><td class="cell-primary">PKR ${net.toLocaleString()}</td></tr>`;
+  }).join('');
+  document.getElementById('payroll-tbody').innerHTML = payRows;
+
+  const clientCards = CLIENTS_LIST.map(([name, industry, city, hc, status]) => `
+    <div class="card client-card">
+      <div class="top">
+        <div><div class="cname">${name}</div><div class="cindustry">${industry} · ${city}</div></div>
+        <span class="badge ${STATUS_TONE[status]}">${status}</span>
+      </div>
+      <div class="metrics">
+        <div>Deployed<b>${hc}</b></div>
+        <div>Sites<b>${Math.max(1, Math.round(hc/120))}</b></div>
+      </div>
+      <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name + ' ' + city + ' Pakistan')}" target="_blank" rel="noreferrer">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        View on map
+      </a>
+    </div>`).join('');
+  document.getElementById('clients-grid').innerHTML = clientCards;
+
+  // ---- Verification ----
+  const verifTypes = ['Police clearance', 'NADRA verification', 'Education check', 'Reference check'];
+  const verifStatus = ['PENDING', 'PENDING', 'CLEARED', 'FLAGGED', 'CLEARED'];
+  document.getElementById('verification-tbody').innerHTML = NAMES.slice(0, 8).map((n, i) => `
+    <tr><td class="cell-primary">${n}</td><td>${verifTypes[i % verifTypes.length]}</td><td>${20 + i} Jul 2026</td>
+    <td><span class="badge ${STATUS_TONE[verifStatus[i % verifStatus.length]] || 'warning'}">${verifStatus[i % verifStatus.length]}</span></td></tr>`).join('');
+
+  // ---- Attendance ----
+  const attStatus = ['PRESENT', 'PRESENT', 'LATE', 'PRESENT', 'ABSENT', 'PRESENT', 'HALF_DAY'];
+  document.getElementById('attendance-tbody').innerHTML = NAMES.slice(0, 9).map((n, i) => {
+    const s = attStatus[i % attStatus.length];
+    const tone = s === 'PRESENT' ? 'success' : s === 'ABSENT' ? 'destructive' : 'warning';
+    return `<tr><td class="cell-primary">${n}</td><td>${CLIENTS_LIST[i % (CLIENTS_LIST.length-2)][0]}</td>
+      <td>${s === 'ABSENT' ? '—' : '08:0' + (i%6) + ' AM'}</td><td>${s === 'ABSENT' ? '—' : '05:1' + (i%6) + ' PM'}</td>
+      <td><span class="badge ${tone}">${s.replace('_',' ')}</span></td></tr>`;
+  }).join('');
+
+  // ---- Leave ----
+  const leaveTypes = ['Casual', 'Sick', 'Annual', 'Unpaid'];
+  const leaveStatus = ['PENDING', 'APPROVED', 'APPROVED', 'REJECTED'];
+  document.getElementById('leave-tbody').innerHTML = NAMES.slice(0, 7).map((n, i) => `
+    <tr><td class="cell-primary">${n}</td><td>${leaveTypes[i % leaveTypes.length]}</td>
+    <td>${3 + i} – ${5 + i} Aug 2026</td><td>${2 + (i % 3)}</td>
+    <td><span class="badge ${STATUS_TONE[leaveStatus[i % leaveStatus.length]] || 'warning'}">${leaveStatus[i % leaveStatus.length]}</span></td></tr>`).join('');
+
+  // ---- Deployment ----
+  const shifts = ['Morning', 'General', 'Night'];
+  document.getElementById('deployment-tbody').innerHTML = NAMES.slice(0, 8).map((n, i) => `
+    <tr><td class="cell-primary">${n}</td><td>${CLIENTS_LIST[i % (CLIENTS_LIST.length-2)][0]}</td>
+    <td>Site ${1 + (i % 3)}</td><td>${shifts[i % shifts.length]}</td>
+    <td><span class="badge success">ACTIVE</span></td></tr>`).join('');
+
+  // ---- Finance ----
+  const invStatus = ['PAID', 'SENT', 'PARTIALLY_PAID', 'PAID', 'OVERDUE'];
+  document.getElementById('finance-tbody').innerHTML = Array.from({length: 6}, (_, i) => {
+    const s = invStatus[i % invStatus.length];
+    const total = (1.2 + i * 0.4).toFixed(1);
+    return `<tr><td class="cell-primary">INV-2026-0${140 - i}</td><td>${CLIENTS_LIST[i % (CLIENTS_LIST.length-2)][0]}</td>
+      <td>${1 + i} Aug 2026</td><td>PKR ${total}M</td>
+      <td><span class="badge ${STATUS_TONE[s] || 'warning'}">${s.replace('_',' ')}</span></td></tr>`;
+  }).join('');
+
+  // ---- Legal & compliance ----
+  const filings = [
+    ['EOBI contribution — July', 'EOBI', '15 Aug 2026', 'PENDING'],
+    ['SESSI contribution — July', 'SESSI', '15 Aug 2026', 'PENDING'],
+    ['SRB sales tax return', 'SRB', '18 Aug 2026', 'PENDING'],
+    ['FBR withholding statement', 'FBR', '5 Aug 2026', 'OVERDUE'],
+    ['EOBI contribution — June', 'EOBI', '15 Jul 2026', 'OVERDUE'],
+    ['SESSI contribution — June', 'SESSI', '15 Jul 2026', 'SUBMITTED'],
+  ];
+  document.getElementById('legal-tbody').innerHTML = filings.map(([title, auth, due, status]) => `
+    <tr><td class="cell-primary">${title}</td><td>${auth}</td><td>${due}</td>
+    <td><span class="badge ${STATUS_TONE[status] || 'warning'}">${status}</span></td>
+    <td><a class="maplink" href="#" onclick="alert('Downloads a .ics calendar invite for this deadline in the live app.'); return false;">📅 Add to calendar</a></td></tr>`).join('');
+
+  // ---- Documents ----
+  const docCats = ['CNIC', 'Employment contract', 'Police certificate', 'Medical fitness'];
+  document.getElementById('documents-tbody').innerHTML = NAMES.slice(0, 6).map((n, i) => `
+    <tr><td class="cell-primary">${docCats[i % docCats.length]}</td><td>${n}</td><td>${docCats[i % docCats.length]}</td>
+    <td><span class="badge warning">${10 + i} Aug 2026</span></td></tr>`).join('');
+
+  // ---- Assets ----
+  const assetNames = ['Uniform set', 'Safety helmet', 'Laptop — Dell 5420', 'Forklift key set', 'ID card printer', 'Toyota Hilux (LEA-4471)'];
+  const assetStatus = ['ISSUED', 'ISSUED', 'IN_STOCK', 'ISSUED', 'UNDER_REPAIR', 'ISSUED'];
+  document.getElementById('assets-tbody').innerHTML = assetNames.map((a, i) => `
+    <tr><td class="cell-primary">${a}</td><td>${['Uniforms','Safety Equipment','IT Equipment','Tools & Machinery','IT Equipment','Vehicles'][i]}</td>
+    <td>${assetStatus[i] === 'IN_STOCK' ? '—' : NAMES[i]}</td><td>${assetStatus[i] === 'IN_STOCK' ? '—' : (5+i) + ' Jul 2026'}</td>
+    <td><span class="badge ${STATUS_TONE[assetStatus[i]] || 'warning'}">${assetStatus[i].replace('_',' ')}</span></td></tr>`).join('');
+
+  // ---- Helpdesk ----
+  const tickets = [
+    ['TCK-1042', 'Interloop Ltd (client)', 'Billing', 'HIGH', 'OPEN'],
+    ['TCK-1041', 'Ahmed Raza (employee)', 'Attendance', 'MEDIUM', 'IN_PROGRESS'],
+    ['TCK-1039', 'Al-Karam Textiles (client)', 'Workforce', 'HIGH', 'ESCALATED'],
+    ['TCK-1035', 'Sana Yousaf (employee)', 'General', 'LOW', 'RESOLVED'],
+    ['TCK-1030', 'Descon Engineering (client)', 'Complaint', 'MEDIUM', 'CLOSED'],
+  ];
+  document.getElementById('helpdesk-tbody').innerHTML = tickets.map(([id, from, cat, pr, status]) => `
+    <tr><td class="cell-primary">${id}</td><td>${from}</td><td>${cat}</td>
+    <td><span class="badge ${pr === 'HIGH' ? 'destructive' : pr === 'MEDIUM' ? 'warning' : 'muted'}">${pr}</span></td>
+    <td><span class="badge ${STATUS_TONE[status] || 'warning'}">${status.replace('_',' ')}</span></td></tr>`).join('');
+
+  // ---- Employee Cases ----
+  const CASE_TYPES = ['Inquiry','Resignation','Leave Application','Attendance Issue','Salary Issue','Client Complaint','Document Request','Medical Case','Legal Case','Other'];
+  const cases = [
+    ['CASE-2026-0031', 'Ahmed Raza', 'Attendance Issue', 'MEDIUM', 'Sana Malik', '5 Aug 2026', 'OPEN'],
+    ['CASE-2026-0029', 'Bilal Hussain', 'Salary Issue', 'HIGH', 'Aslam Bhatti', '3 Aug 2026', 'UNDER_REVIEW'],
+    ['CASE-2026-0027', 'Sana Yousaf', 'Leave Application', 'LOW', 'Sana Malik', '—', 'APPROVED'],
+    ['CASE-2026-0025', 'Kamran Ali', 'Client Complaint', 'HIGH', 'Aslam Bhatti', '1 Aug 2026', 'PENDING_INFORMATION'],
+    ['CASE-2026-0022', 'Nida Parveen', 'Document Request', 'LOW', 'Sana Malik', '—', 'CLOSED'],
+    ['CASE-2026-0019', 'Waqas Ahmed', 'Medical Case', 'MEDIUM', 'Unassigned', '30 Jul 2026', 'OPEN'],
+    ['CASE-2026-0014', 'Hina Shahid', 'Inquiry', 'LOW', 'Sana Malik', '—', 'REJECTED'],
+    ['CASE-2026-0009', 'Faisal Mehmood', 'Resignation', 'MEDIUM', 'Aslam Bhatti', '—', 'CLOSED'],
+  ];
+  document.getElementById('cases-tbody').innerHTML = cases.map(([no, emp, type, pr, approver, followup, status]) => {
+    const overdue = followup !== '—' && ['OPEN','UNDER_REVIEW','PENDING_INFORMATION'].includes(status);
+    return `<tr><td><div class="cell-primary">${emp}</div><div class="cell-sub">${no}</div></td>
+    <td><span class="badge muted">${type}</span></td>
+    <td><span class="badge ${pr === 'HIGH' ? 'destructive' : pr === 'MEDIUM' ? 'warning' : 'muted'}">${pr}</span></td>
+    <td>${approver === 'Unassigned' ? '<span class="cell-sub">Unassigned</span>' : approver}</td>
+    <td>${overdue ? `<span style="color:hsl(var(--destructive));font-weight:600;">${followup}</span>` : followup}</td>
+    <td><span class="badge ${STATUS_TONE[status] || 'warning'}">${status.replace(/_/g,' ')}</span></td></tr>`;
+  }).join('');
+
+  const casesByCategory = {};
+  const casesByStatus = {};
+  cases.forEach(([, , type, , , , status]) => {
+    casesByCategory[type] = (casesByCategory[type] || 0) + 1;
+    casesByStatus[status] = (casesByStatus[status] || 0) + 1;
+  });
+  document.getElementById('cases-by-category').innerHTML = Object.entries(casesByCategory)
+    .map(([label, count]) => `<span class="badge muted">${label} <b style="margin-left:4px;">${count}</b></span>`).join('');
+  document.getElementById('cases-by-status').innerHTML = Object.entries(casesByStatus)
+    .map(([label, count]) => `<span class="badge ${STATUS_TONE[label] || 'muted'}">${label.replace(/_/g,' ')} <b style="margin-left:4px;">${count}</b></span>`).join('');
+</script>
+
+</body>
+</html>
